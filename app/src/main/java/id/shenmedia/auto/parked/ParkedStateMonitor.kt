@@ -1,4 +1,4 @@
-package id.rehat.auto.parked
+package id.shenmedia.auto.parked
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -68,7 +68,7 @@ class ParkedStateMonitor(context: Context) {
     }
 
     companion object {
-        private const val PREFS_NAME = "rehat_parked_state"
+        private const val PREFS_NAME = "shenmedia_parked_state"
         private const val KEY_OVERRIDE = "manual_override"
         private const val UPDATE_INTERVAL_MS = 3000L
         private const val PARKED_DEBOUNCE_MS = 5000L

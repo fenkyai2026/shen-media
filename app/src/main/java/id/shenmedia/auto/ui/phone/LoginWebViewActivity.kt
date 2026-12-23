@@ -1,4 +1,4 @@
-package id.rehat.auto.ui.phone
+package id.shenmedia.auto.ui.phone
 
 import android.content.Context
 import android.content.Intent
@@ -7,7 +7,7 @@ import android.webkit.CookieManager
 import android.webkit.WebView
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.widget.Toolbar
-import id.rehat.auto.R
+import id.shenmedia.auto.R
 
 /**
  * Lets the user log in to a shortcut's site from the phone's own keyboard.

@@ -1,4 +1,4 @@
-package id.rehat.auto.content
+package id.shenmedia.auto.content
 
 enum class ShortcutType { WEB, STREAM }
 

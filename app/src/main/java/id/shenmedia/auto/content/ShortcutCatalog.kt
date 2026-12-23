@@ -1,4 +1,4 @@
-package id.rehat.auto.content
+package id.shenmedia.auto.content
 
 import android.content.Context
 import android.content.SharedPreferences
@@ -73,7 +73,7 @@ class ShortcutCatalog(context: Context) {
     }
 
     companion object {
-        private const val PREFS_NAME = "rehat_catalog"
+        private const val PREFS_NAME = "shenmedia_catalog"
         private const val KEY_CATALOG = "catalog_json"
     }
 }

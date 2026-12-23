@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "id.rehat.auto"
+    namespace = "id.shenmedia.auto"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "id.rehat.auto"
+        applicationId = "id.shenmedia.auto"
         minSdk = 26
         targetSdk = 34
         versionCode = 1

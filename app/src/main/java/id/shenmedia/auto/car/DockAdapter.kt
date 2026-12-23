@@ -1,12 +1,12 @@
-package id.rehat.auto.car
+package id.shenmedia.auto.car
 
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
-import id.rehat.auto.R
-import id.rehat.auto.content.Shortcut
+import id.shenmedia.auto.R
+import id.shenmedia.auto.content.Shortcut
 
 class DockAdapter(
     private val items: List<Shortcut>,

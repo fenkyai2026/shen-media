@@ -1,4 +1,4 @@
-package id.rehat.auto.car
+package id.shenmedia.auto.car
 
 import android.Manifest
 import android.content.pm.PackageManager
@@ -12,13 +12,13 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import id.rehat.auto.R
-import id.rehat.auto.content.Shortcut
-import id.rehat.auto.content.ShortcutCatalog
-import id.rehat.auto.content.ShortcutType
-import id.rehat.auto.engine.WebShortcutEngine
-import id.rehat.auto.parked.ParkedStateMonitor
-import id.rehat.auto.radio.RadioPlayerService
+import id.shenmedia.auto.R
+import id.shenmedia.auto.content.Shortcut
+import id.shenmedia.auto.content.ShortcutCatalog
+import id.shenmedia.auto.content.ShortcutType
+import id.shenmedia.auto.engine.WebShortcutEngine
+import id.shenmedia.auto.parked.ParkedStateMonitor
+import id.shenmedia.auto.radio.RadioPlayerService
 
 /**
  * Full-screen dock shown on the car's display. Only ever started internally

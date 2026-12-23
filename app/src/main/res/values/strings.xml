@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Rehat</string>
+    <string name="app_name">Shen Media</string>
     <string name="companion_subtitle">Atur dock, login, dan simulasi mode parkir dari sini. Dock yang sama akan tampil di layar mobil lewat Android Auto.</string>
     <string name="simulate_parked">Anggap sedang parkir (untuk uji coba)</string>
     <string name="add_shortcut">Tambah shortcut</string>
@@ -11,7 +11,7 @@
     <string name="login">Login</string>
     <string name="login_to">Login ke %1$s</string>
     <string name="park_to_watch">Parkir dulu untuk menonton</string>
-    <string name="grant_location_from_phone">Izinkan akses lokasi dari aplikasi Rehat di ponsel dulu</string>
+    <string name="grant_location_from_phone">Izinkan akses lokasi dari aplikasi Shen Media di ponsel dulu</string>
     <string name="radio_playing">Sedang memutar radio</string>
     <string name="radio_channel_name">Pemutaran radio</string>
     <string name="stop">Berhenti</string>

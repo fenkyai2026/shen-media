@@ -1,11 +1,11 @@
-package id.rehat.auto.engine
+package id.shenmedia.auto.engine
 
 import android.content.Context
 import android.view.ViewGroup
 import android.webkit.CookieManager
 import android.webkit.WebSettings
 import android.webkit.WebView
-import id.rehat.auto.block.AdBlockWebViewClient
+import id.shenmedia.auto.block.AdBlockWebViewClient
 
 /**
  * Keeps a small cache of configured WebViews per shortcut id so switching

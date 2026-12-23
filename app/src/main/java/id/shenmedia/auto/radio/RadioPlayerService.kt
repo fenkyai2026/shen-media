@@ -1,4 +1,4 @@
-package id.rehat.auto.radio
+package id.shenmedia.auto.radio
 
 import android.app.Notification
 import android.app.NotificationChannel
@@ -12,7 +12,7 @@ import android.os.IBinder
 import androidx.core.app.NotificationCompat
 import androidx.media3.common.MediaItem
 import androidx.media3.exoplayer.ExoPlayer
-import id.rehat.auto.R
+import id.shenmedia.auto.R
 
 /**
  * Plays a single live audio stream as a foreground service, so playback
@@ -86,7 +86,7 @@ class RadioPlayerService : Service() {
     companion object {
         private const val EXTRA_URL = "url"
         private const val EXTRA_TITLE = "title"
-        private const val ACTION_STOP = "id.rehat.auto.radio.STOP"
+        private const val ACTION_STOP = "id.shenmedia.auto.radio.STOP"
         private const val CHANNEL_ID = "radio_playback"
         private const val NOTIFICATION_ID = 42
 

@@ -1,4 +1,4 @@
-package id.rehat.auto.ui.phone
+package id.shenmedia.auto.ui.phone
 
 import android.Manifest
 import android.content.Intent
@@ -14,13 +14,13 @@ import androidx.core.content.ContextCompat
 import androidx.recyclerview.widget.ItemTouchHelper
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import id.rehat.auto.R
-import id.rehat.auto.car.CarDisplayActivity
-import id.rehat.auto.car.CarDisplayDetector
-import id.rehat.auto.content.Shortcut
-import id.rehat.auto.content.ShortcutCatalog
-import id.rehat.auto.databinding.ActivityMainBinding
-import id.rehat.auto.parked.ParkedStateMonitor
+import id.shenmedia.auto.R
+import id.shenmedia.auto.car.CarDisplayActivity
+import id.shenmedia.auto.car.CarDisplayDetector
+import id.shenmedia.auto.content.Shortcut
+import id.shenmedia.auto.content.ShortcutCatalog
+import id.shenmedia.auto.databinding.ActivityMainBinding
+import id.shenmedia.auto.parked.ParkedStateMonitor
 
 /**
  * Single launcher entry point. When opened from the Android Auto car

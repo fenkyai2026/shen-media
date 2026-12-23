@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "Rehat"
+rootProject.name = "ShenMedia"
 include(":app")

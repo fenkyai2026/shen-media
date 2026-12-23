@@ -1,7 +1,7 @@
 <resources>
-    <style name="Theme.Rehat" parent="Theme.Material3.DayNight.NoActionBar" />
+    <style name="Theme.ShenMedia" parent="Theme.Material3.DayNight.NoActionBar" />
 
-    <style name="Theme.Rehat.CarDisplay" parent="Theme.Material3.DayNight.NoActionBar">
+    <style name="Theme.ShenMedia.CarDisplay" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="android:windowFullscreen">true</item>
         <item name="android:windowContentOverlay">@null</item>
     </style>

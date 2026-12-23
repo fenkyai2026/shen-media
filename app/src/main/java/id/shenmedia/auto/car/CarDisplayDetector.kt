@@ -1,4 +1,4 @@
-package id.rehat.auto.car
+package id.shenmedia.auto.car
 
 import android.app.UiModeManager
 import android.content.Context

@@ -1,4 +1,4 @@
-# Rehat
+# Shen Media
 
 Aplikasi Android yang menampilkan dock shortcut (YouTube, Netflix, radio, dst) full-screen di layar head unit mobil lewat Android Auto, hanya aktif saat mobil terparkir. MVP ini fokus ke engine inti: proyeksi dock ke layar mobil, WebView dengan dukungan EME/Widevine L3 untuk Netflix dkk, ad-block dasar, dan radio bawaan lewat ExoPlayer.
 
@@ -10,7 +10,7 @@ Output tahap ini adalah **APK untuk sideload** (dipasang langsung, bukan dari Pl
 2. Jalankan modul `app` di ponsel Android (API 26+) seperti aplikasi biasa dulu untuk mengatur dock, login, dan coba toggle "Anggap sedang parkir".
 3. Di ponsel, aktifkan **Android Auto → Pengaturan → tentang → ketuk versi beberapa kali → menu developer → Unknown sources**.
 4. Hubungkan ke head unit asli, atau pakai [Android Auto Desktop Head Unit (DHU)](https://developer.android.com/training/cars/testing) untuk simulasi di komputer.
-5. Dari layar mobil/DHU, buka ikon "Rehat" — ini otomatis mengarah ke tampilan dock mobil (`CarDisplayActivity`), bukan layar pengaturan ponsel.
+5. Dari layar mobil/DHU, buka ikon "Shen Media" — ini otomatis mengarah ke tampilan dock mobil (`CarDisplayActivity`), bukan layar pengaturan ponsel.
 6. Tampilan dock terkunci ("Parkir dulu untuk menonton") sampai mobil benar-benar diam cukup lama, atau toggle manual di ponsel diaktifkan untuk keperluan uji coba.
 7. Untuk APK yang bisa dipasang langsung di ponsel lain: `Build > Generate Signed Bundle / APK` di Android Studio, atau `gradlew assembleDebug` setelah wrapper tersedia.
 

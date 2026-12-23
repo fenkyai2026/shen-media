@@ -1,4 +1,4 @@
-package id.rehat.auto.ui.phone
+package id.shenmedia.auto.ui.phone
 
 import android.view.LayoutInflater
 import android.view.View
@@ -6,8 +6,8 @@ import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 import com.google.android.material.switchmaterial.SwitchMaterial
-import id.rehat.auto.R
-import id.rehat.auto.content.Shortcut
+import id.shenmedia.auto.R
+import id.shenmedia.auto.content.Shortcut
 
 class ShortcutAdapter(
     private val items: MutableList<Shortcut>,
