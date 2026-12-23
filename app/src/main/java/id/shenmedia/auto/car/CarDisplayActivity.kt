@@ -89,6 +89,10 @@ class CarDisplayActivity : AppCompatActivity() {
         contentContainer.removeAllViews()
         LayoutInflater.from(this).inflate(R.layout.view_stream_playing, contentContainer, true)
         contentContainer.findViewById<TextView>(R.id.streamTitle).text = shortcut.title
+        contentContainer.findViewById<View>(R.id.streamStopButton).setOnClickListener {
+            RadioPlayerService.stop(this)
+            contentContainer.removeAllViews()
+        }
         RadioPlayerService.play(this, shortcut.url, shortcut.title)
     }
 

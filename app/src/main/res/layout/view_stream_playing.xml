@@ -6,18 +6,49 @@
     android:gravity="center"
     android:orientation="vertical">
 
-    <ImageView
-        android:layout_width="64dp"
-        android:layout_height="64dp"
-        android:src="@drawable/ic_radio"
-        app:tint="@android:color/white" />
+    <FrameLayout
+        android:layout_width="96dp"
+        android:layout_height="96dp">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_avatar_circle"
+            android:backgroundTint="@color/brand_primary" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="26dp"
+            android:src="@drawable/ic_radio"
+            app:tint="@android:color/white" />
+    </FrameLayout>
 
     <TextView
         android:id="@+id/streamTitle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="12dp"
-        android:textColor="@android:color/white"
-        android:textSize="18sp" />
+        android:layout_marginTop="16dp"
+        android:textColor="@color/car_text_primary"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="@string/radio_playing"
+        android:textColor="@color/car_text_secondary"
+        android:textSize="13sp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/streamStopButton"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/stop"
+        android:textColor="@color/car_text_primary"
+        app:strokeColor="@color/car_tile_stroke" />
 
 </LinearLayout>
