@@ -1,0 +1,34 @@
+[
+  {
+    "id": "youtube",
+    "title": "YouTube",
+    "type": "WEB",
+    "url": "https://m.youtube.com",
+    "enabled": true,
+    "order": 0
+  },
+  {
+    "id": "netflix",
+    "title": "Netflix",
+    "type": "WEB",
+    "url": "https://www.netflix.com/browse",
+    "enabled": true,
+    "order": 1
+  },
+  {
+    "id": "radio_groove_salad",
+    "title": "Radio: Groove Salad",
+    "type": "STREAM",
+    "url": "https://ice1.somafm.com/groovesalad-128-mp3",
+    "enabled": true,
+    "order": 2
+  },
+  {
+    "id": "radio_drone_zone",
+    "title": "Radio: Drone Zone",
+    "type": "STREAM",
+    "url": "https://ice1.somafm.com/dronezone-128-mp3",
+    "enabled": true,
+    "order": 3
+  }
+]

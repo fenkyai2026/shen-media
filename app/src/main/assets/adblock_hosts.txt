@@ -1,0 +1,10 @@
+# Daftar host iklan/tracker dasar untuk AdBlockWebViewClient.
+# Cocok juga untuk subdomain (dicek dengan endsWith(".host")).
+doubleclick.net
+googlesyndication.com
+googleadservices.com
+google-analytics.com
+googletagmanager.com
+adservice.google.com
+adnxs.com
+scorecardresearch.com
