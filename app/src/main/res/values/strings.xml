@@ -15,4 +15,10 @@
     <string name="radio_playing">Sedang memutar radio</string>
     <string name="radio_channel_name">Pemutaran radio</string>
     <string name="stop">Berhenti</string>
+    <string name="update">Update</string>
+    <string name="check_update">Cek update</string>
+    <string name="update_available">Update tersedia: %1$s</string>
+    <string name="update_not_available">Sudah pakai versi terbaru</string>
+    <string name="update_downloading">Mengunduh update\u2026</string>
+    <string name="update_allow_install_source">Izinkan instal dari sumber ini dulu, lalu tekan Update lagi</string>
 </resources>

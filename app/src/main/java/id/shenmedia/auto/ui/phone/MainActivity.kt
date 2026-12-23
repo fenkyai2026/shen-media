@@ -11,6 +11,7 @@ import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
+import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.ItemTouchHelper
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
@@ -21,6 +22,9 @@ import id.shenmedia.auto.content.Shortcut
 import id.shenmedia.auto.content.ShortcutCatalog
 import id.shenmedia.auto.databinding.ActivityMainBinding
 import id.shenmedia.auto.parked.ParkedStateMonitor
+import id.shenmedia.auto.update.AppUpdater
+import id.shenmedia.auto.update.UpdateInfo
+import kotlinx.coroutines.launch
 
 /**
  * Single launcher entry point. When opened from the Android Auto car
@@ -68,6 +72,43 @@ class MainActivity : AppCompatActivity() {
         }
 
         requestLocationPermissionIfNeeded()
+
+        binding.checkUpdateText.setOnClickListener { checkForUpdates(manual = true) }
+        checkForUpdates(manual = false)
+    }
+
+    private fun checkForUpdates(manual: Boolean) {
+        lifecycleScope.launch {
+            val info = AppUpdater.checkLatest()
+            if (info != null) {
+                showUpdateBar(info)
+            } else if (manual) {
+                Toast.makeText(this@MainActivity, R.string.update_not_available, Toast.LENGTH_SHORT).show()
+            }
+        }
+    }
+
+    private fun showUpdateBar(info: UpdateInfo) {
+        binding.updateBar.visibility = android.view.View.VISIBLE
+        binding.updateText.text = getString(R.string.update_available, info.versionName)
+        binding.updateButton.setOnClickListener { performUpdate(info) }
+    }
+
+    private fun performUpdate(info: UpdateInfo) {
+        lifecycleScope.launch {
+            Toast.makeText(this@MainActivity, R.string.update_downloading, Toast.LENGTH_SHORT).show()
+            val apkFile = AppUpdater.download(this@MainActivity, info.apkUrl)
+            if (AppUpdater.canInstallPackages(this@MainActivity)) {
+                AppUpdater.install(this@MainActivity, apkFile)
+            } else {
+                Toast.makeText(
+                    this@MainActivity,
+                    R.string.update_allow_install_source,
+                    Toast.LENGTH_LONG
+                ).show()
+                AppUpdater.requestInstallPermission(this@MainActivity)
+            }
+        }
     }
 
     private fun attachDragReorder() {
